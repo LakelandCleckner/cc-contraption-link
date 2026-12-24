@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "io.github.lakelandcleckner.cclink.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "mixins": ["ComputerActorMixin", "ComputerMovementBehaviourMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

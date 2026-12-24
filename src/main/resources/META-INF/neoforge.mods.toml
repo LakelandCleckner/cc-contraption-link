@@ -1,0 +1,46 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "cc_contraption_link"
+version = "1.0.0"
+displayName = "CC Contraption Link"
+authors="LakelandCleckner"
+displayURL="https://github.com/LakelandCleckner/cc-contraption-link"
+description = '''
+Add-on for CCCCC: computers riding a Create contraption get a "contraption_link" peripheral
+(position, velocity, storage, tanks, drills/mining, actor on/off, minecart brake/push, train info).
+Server-side only.
+'''
+
+[[dependencies.cc_contraption_link]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.cc_contraption_link]]
+modId = "ccccc"
+type = "required"
+versionRange = "[1.1.0,)"
+ordering = "AFTER"
+side = "SERVER"
+
+[[dependencies.cc_contraption_link]]
+modId = "create"
+type = "required"
+versionRange = "[6.0.8,)"
+ordering = "AFTER"
+side = "SERVER"
+
+[[dependencies.cc_contraption_link]]
+modId = "computercraft"
+type = "required"
+versionRange = "[1.116,)"
+ordering = "AFTER"
+side = "SERVER"
+
+[[mixins]]
+config = "cc_contraption_link.mixins.json"
